@@ -1,7 +1,7 @@
-# Dependencies
+# Dependencies (only needed for development/validation tools)
 node_modules/
-package-lock.json
 package.json
+package-lock.json
 
 # Logs
 *.log
