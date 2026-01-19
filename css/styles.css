@@ -528,6 +528,7 @@ footer {
   margin-bottom: var(--spacing-lg);
 }
 
+.footer-section h3,
 .footer-section h4 {
   color: white;
   margin-bottom: var(--spacing-sm);
